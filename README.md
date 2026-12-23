@@ -39,14 +39,17 @@ The application supports three types of users, each with different permissions:
 ### Administrator Menu
 ![Administrator Menu](screenshots/admin-menu.png)
 
-### Vehicle Management
-![Vehicle Management](screenshots/vehicle-management.png)
-
 ### Reservations
 ![Reservations](screenshots/reservations.png)
 
 ### Customer Menu
-![Customer Menu](screenshots/customer-menu.png)
+![Customer Menu](screenshots/user-menu.png)
+
+### Vehicle Management
+![Vehicle Management](screenshots/vehicle-management.png)
+
+### Vehicle Reservation
+![Vehicle Management](screenshots/vehicle-reservation.png)
 
 ## Application Overview
 
